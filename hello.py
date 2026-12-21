@@ -3,4 +3,7 @@ print("My name is Farhad Nayyer.")
 print("This is my first Git project.")
 print("I am learning Git and GitHub.")
 print("My next project will use Raspberry Pi and MQTT.")
+
 # Thank you it was very nice!
+# ok
+print("I will also learn Python and C programming.")
