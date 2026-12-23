@@ -7,6 +7,7 @@ print("My next project will use Raspberry Pi and MQTT.")
 X = 4
 y = 6
 z = X + y
+M = X * y
 print("The sum of X and Y is:", z)
 print("The difference of X and Y is:", X - y)
-print("multyply x and y")
+print("The product of X and Y is:", M)
