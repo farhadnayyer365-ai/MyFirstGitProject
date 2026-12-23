@@ -9,3 +9,4 @@ y = 6
 z = X + y
 print("The sum of X and Y is:", z)
 print("The difference of X and Y is:", X - y)
+print("multyply x and y")
