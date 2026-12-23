@@ -4,3 +4,8 @@ print("This is my first Git project.")
 print("I am learning Git and GitHub.")
 print("My next project will use Raspberry Pi and MQTT.")
 # I will continue learnin Git and Github.
+X = 4
+y = 6
+z = X + y
+print("The sum of X and Y is:", z)
+print("The difference of X and Y is:", X - y)
