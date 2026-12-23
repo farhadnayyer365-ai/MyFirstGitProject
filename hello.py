@@ -7,3 +7,4 @@ print("My next project will use Raspberry Pi and MQTT.")
 # Thank you it was very nice!
 # ok
 print("I will also learn Python and C programming.")
+# this is the secont day of my test
